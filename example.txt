@@ -1,1 +1,2 @@
-conflicting change
+main branch example 
+extra line for conflict
